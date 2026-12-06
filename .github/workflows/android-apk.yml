@@ -1,9 +1,6 @@
 name: Android APK
 on:
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["android-app/**", ".github/workflows/android-apk.yml"]
+  workflow_dispatch:   # run by hand after web testing; switch back to push builds once the signing key is added
 permissions:
   contents: write
 jobs:
