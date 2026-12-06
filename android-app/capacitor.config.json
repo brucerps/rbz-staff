@@ -3,9 +3,9 @@
   "appName": "RBZ Mercury Staff",
   "webDir": "www",
   "server": {
-    "url": "https://brucerps.github.io/rbz-staff/index.html?source=app",
+    "url": "https://rbz.rockpapersscissors.in/index.html?source=app",
     "allowNavigation": [
-      "brucerps.github.io",
+      "rbz.rockpapersscissors.in",
       "*.supabase.co"
     ]
   },

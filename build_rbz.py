@@ -10,6 +10,7 @@ from pathlib import Path
 
 SRC, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 HERE = Path(__file__).resolve().parent
+BR = HERE / "brand" if (HERE / "brand").is_dir() else HERE
 CFG = json.loads((HERE / "rbz.config.json").read_text())
 OLD_REF = "rcnvbrpoheefipuaxlmx"
 
@@ -25,9 +26,9 @@ for f in ["crm-extra.js", "collections.js", "sw.js"]:
     shutil.copy(SRC / f, OUT / f)
 for d in ["supabase", "google-sheets"]:
     shutil.copytree(SRC / d, OUT / d, dirs_exist_ok=True)
-shutil.copytree(HERE / "fonts", OUT / "fonts", dirs_exist_ok=True)
+shutil.copytree(BR / "fonts", OUT / "fonts", dirs_exist_ok=True)
 for f in ["theme.css", "logo-rbz.svg", "rbz-edition.js"]:
-    shutil.copy(HERE / f, OUT / f)
+    shutil.copy(BR / f, OUT / f)
 
 # ---------- index.html ----------
 h = (SRC / "index.html").read_text()
@@ -74,7 +75,7 @@ for f in ["crm-extra.js", "collections.js"]:
               {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}, indent=2))
 
 # ---------- icons from the logo ----------
-svg = HERE / "logo-rbz.svg"
+svg = BR / "logo-rbz.svg"
 def png(size, path, pad=0):
     inner = size - 2 * pad
     subprocess.run(["rsvg-convert", "-w", str(inner), "-h", str(inner), str(svg), "-o", "/tmp/_rbz.png"], check=True)

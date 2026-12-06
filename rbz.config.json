@@ -1,9 +1,9 @@
 {
-  "supabase_ref": "RBZ_PROJECT_REF",
-  "supabase_publishable_key": "RBZ_PUBLISHABLE_KEY",
+  "supabase_ref": "qwmsfvehqcqtpvltadaf",
+  "supabase_publishable_key": "sb_publishable_9k6nZa_PZkZd0sO1zFcVEw_mnHcAaVx",
   "app_id": "in.rbzmercury.staff",
-  "web_url": "https://brucerps.github.io/rbz-staff",
-  "web_domain": "",
+  "web_url": "https://rbz.rockpapersscissors.in",
+  "web_domain": "rbz.rockpapersscissors.in",
   "email_domain": "rbzmercury.in",
   "website": "rbzmercury.in",
   "notify_email": "info@rockpapersscissors.in"
