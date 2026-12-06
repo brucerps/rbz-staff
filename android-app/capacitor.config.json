@@ -1,0 +1,15 @@
+{
+  "appId": "in.rbzmercury.staff",
+  "appName": "RBZ Mercury Staff",
+  "webDir": "www",
+  "server": {
+    "url": "https://brucerps.github.io/rbz-staff/index.html?source=app",
+    "allowNavigation": [
+      "brucerps.github.io",
+      "*.supabase.co"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#F0F8F3"
+  }
+}

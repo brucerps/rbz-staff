@@ -1,0 +1,10 @@
+{
+  "supabase_ref": "RBZ_PROJECT_REF",
+  "supabase_publishable_key": "RBZ_PUBLISHABLE_KEY",
+  "app_id": "in.rbzmercury.staff",
+  "web_url": "https://brucerps.github.io/rbz-staff",
+  "web_domain": "",
+  "email_domain": "rbzmercury.in",
+  "website": "rbzmercury.in",
+  "notify_email": "info@rockpapersscissors.in"
+}

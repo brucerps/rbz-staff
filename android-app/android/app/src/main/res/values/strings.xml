@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RBZ Mercury Staff</string>
+    <string name="title_activity_main">RBZ Mercury Staff</string>
+    <string name="package_name">in.rbzmercury.staff</string>
+    <string name="custom_url_scheme">in.rbzmercury.staff</string>
+</resources>

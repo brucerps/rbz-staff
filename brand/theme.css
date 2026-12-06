@@ -1,0 +1,33 @@
+/* RBZ Mercury theme — O2 Automotive brand language: light, mint, green + yellow, Unbounded / Hanken Grotesk */
+@font-face{font-family:'Unbounded';font-weight:700;src:url(fonts/unbounded-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Unbounded';font-weight:800;src:url(fonts/unbounded-800.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Hanken Grotesk';font-weight:400;src:url(fonts/hanken-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Hanken Grotesk';font-weight:600;src:url(fonts/hanken-600.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Hanken Grotesk';font-weight:700;src:url(fonts/hanken-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'JetBrains Mono';font-weight:500;src:url(fonts/mono-500.woff2) format('woff2');font-display:swap}
+:root{--void:#F0F8F3 !important;--ink:#FFFFFF !important;--white:#0D2B22 !important;--soft:#4B635A !important;--dust:#6F857C !important;--ion:#0E9F55 !important;--ion-dim:rgba(14,159,85,.10) !important;--fire:#0E9F55 !important;--fire-btn:#0E9F55 !important;--line:#DCEAE1 !important;--line-2:#C9DED1 !important;--panel:#FFFFFF !important;--panel-2:#FFFFFF !important;--r:18px !important;--display:'Unbounded','Arial Black',system-ui,sans-serif !important;--body:'Hanken Grotesk',system-ui,sans-serif !important;--mono:'JetBrains Mono',ui-monospace,monospace !important;--c-ion:#4B635A !important;--c-mint:#0E9F55 !important;--c-amber:#B98300 !important;--c-violet:#1A73E8 !important;--c-cyan:#0F7A8A !important;--c-fire:#D93025 !important;--ok:#077A3F !important;--bad:#D93025 !important;color-scheme:light}
+html,body{background:var(--void)!important;color:var(--white)}
+#space,.stars,.rock,.hud{display:none!important}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#fff 0%,#F0F8F3 55%,#E8F3FF 100%)}
+.card,.panel,.modal,.mdl,#mdl>div,.stat{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 10px 30px rgba(13,43,34,.06)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+h1,h2,h3,.ttl-r h3{font-family:var(--display)!important;letter-spacing:-.01em;color:var(--white)}
+.btn{background:var(--fire)!important;color:#fff!important;border-radius:999px!important;box-shadow:0 8px 22px rgba(14,159,85,.25)!important;border:0!important}
+.btn.g,.btn-ghost{background:#fff!important;color:var(--white)!important;box-shadow:inset 0 0 0 2px var(--white)!important}
+.btn .ar,.btn b,.arr{background:#FFCC1F!important;color:#0D2B22!important}
+input,select,textarea{background:#fff!important;color:var(--white)!important;border:1.5px solid var(--line-2)!important;border-radius:12px!important}
+input:focus,select:focus,textarea:focus{border-color:#0E9F55!important;box-shadow:0 0 0 4px rgba(14,159,85,.15)!important}
+.mono,label,.eyebrow{color:#077A3F!important}
+.tag{border-radius:999px!important}
+a{color:#0F56B3}
+.note,.sm{color:var(--soft)!important}
+
+.btn.w,#l_go,#pbtn{background:#0E9F55!important}
+aside#nav,#nav,header,.hdr{background:#fff!important;border-color:var(--line)!important;color:var(--white)!important;backdrop-filter:none!important}
+#nav button,#nav a{color:var(--white)!important}
+.tabs{background:#E6F2EA!important}
+.tabs button.on{background:#0E9F55!important;color:#fff!important}
+.bar{background:#E6F2EA!important}
+.logo b,.logo span,.logo em{color:inherit}
+.rbz-logo{display:inline-flex;align-items:center;gap:9px;font:800 17px Unbounded,sans-serif;color:#0D2B22;letter-spacing:-.01em}
+.rbz-logo img{flex:none}
+.rbz-g{color:#0E9F55}
